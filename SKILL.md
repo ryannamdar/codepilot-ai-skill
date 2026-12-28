@@ -1,5 +1,5 @@
 ---
-name: CodePilot AI
+name: codepilot-ai-skill
 description: A disciplined AI software-engineering skill for planning, building, debugging, reviewing, testing, securing, and shipping maintainable applications.
 ---
 
