@@ -98,3 +98,7 @@ CodePilot is free and open source. If you find it useful, optional donations are
 - **Polygon PoS:** POL and compatible assets on Polygon
 
 Always verify the selected network and token before sending. Ethereum and Polygon are different networks; sending on the wrong network may result in lost funds. Donations are voluntary and do not provide special access or guarantees.
+
+## Automated checks
+
+GitHub Actions checks the skill metadata, required documentation files, and relative README links on relevant pushes and pull requests.
